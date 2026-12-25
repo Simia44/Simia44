@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../nav.css">
+</head>
+<body>
+  <site-nav base="../"></site-nav>
+   
+  <div class="title-container">
+    <h1>🌍Geography Quiz🌏</h1>
+    <p id="title-text">15 questions to test how much free time you have!</p>
+    <button id="start-btn" onclick="displayQuestionOne()">Start</button>
+  </div>
+  
+  <!-- #region Question Content -->
+  <div class="questions-container"> 
+    
+    <div class="question-one-container questions-group-poisitioning">
+      <p id="qustion-one-text" class="question-text">
+        If you dig directly down from Spain, which country would you end up in?</p>
+      <button class="question-btns" onclick="questionOneIncorrect()">
+        Costa Rica
+      </button>
+      <button class="question-btns" onclick="questionOneIncorrect()">
+        Dominican Republic
+      </button>
+      <button class="question-btns" onclick="questionOneIncorrect()">
+        Indonesia
+      </button>
+      <button class="question-btns correct-btn" onclick="questionOneCorrect()">
+        New Zealand
+      </button>
+    </div>
+    
+    <div class="question-two-container questions-group-poisitioning">
+      <p id="question-two-text" class="question-text">
+         What are the 3 most common colours country flag colours?</p>
+      <button class="question-btns black-white-blue-hover" onclick="questionTwoIncorrect()">
+        Black, White, Blue
+      </button>
+      <button class="question-btns correct-btn blue-red-white-hover" onclick="questionTwoCorrect()">
+        Blue, Red, White
+      </button>
+      <button class="question-btns green-white-red-hover" onclick="questionTwoIncorrect()">
+        Green, White, Red
+      </button>
+      <button class="question-btns yellow-black-blue-hover" onclick="questionTwoIncorrect()">
+        Yellow, Black, Blue
+      </button>
+    </div>
+    
+    <div class="question-three-container questions-group-poisitioning">
+      <p id="question-three-text" class="question-text">
+        Which country consumes the most coffee per person?</p>
+      <button class="question-btns correct-btn"  onclick="questionThreeCorrect()">
+        Finland
+      </button>
+      <button class="question-btns" onclick="questionThreeIncorrect()">
+        Brazil
+      </button>
+      <button class="question-btns" onclick="questionThreeIncorrect()">
+        United States
+      </button>
+      <button class="question-btns" onclick="questionThreeIncorrect()">
+        Canada
+      </button>
+    </div>
+
+    <div class="question-four-container questions-group-poisitioning">
+      <p id="question-question-four-text" class="question-text">
+        What is the northenmost capital city?</p>
+      <button class="question-btns" onclick="questionFourIncorrect()">
+        Oslo (Norway)
+      </button>
+      <button class="question-btns" onclick="questionFourIncorrect()">
+        Nuuk (Greenland)
+      </button>
+      <button class="question-btns" onclick="questionFourIncorrect()">
+        Helsinki (Finland)
+      </button>
+      <button class="question-btns correct-btn" onclick="questionFourCorrect()">
+        Reykjavik (Iceland)
+      </button>
+      <button class="question-btns" onclick="questionFourIncorrect()">
+        Moscow (Russia)
+      </button>
+      <button class="question-btns" onclick="questionFourIncorrect()">
+        Stockholm (Sweden)
+      </button>
+    </div>
+
+    <div class="question-five-container questions-group-poisitioning">
+      <p id="question-question-five-text" class="question-text">
+        What is the southernmost capital city?</p>
+      <button class="question-btns" onclick="questionFiveIncorrect()">
+        Canberra (Australia)
+      </button>
+      <button class="question-btns correct-btn" onclick="questionFiveCorrect()">
+        Wellington (New Zealand)
+      </button>
+      <button class="question-btns" onclick="questionFiveIncorrect()">
+        Santiago (Chile)
+      </button>
+      <button class="question-btns" onclick="questionFiveIncorrect()">
+        Buenos Aires (Argentina)
+      </button>
+    </div>
+
+    <div class="question-six-container questions-group-poisitioning">
+      <p id="question-six-text" class="question-text">
+        Which country has the most lakes?</p>
+      <button class="question-btns correct-btn" onclick="questionSixCorrect()">
+        Canada
+      </button>
+      <button class="question-btns" onclick="questionSixIncorrect()">
+        Russia
+      </button>
+      <button class="question-btns" onclick="questionSixIncorrect()">
+        Sweden
+      </button>
+      <button class="question-btns" onclick="questionSixIncorrect()">
+        United States
+      </button>
+    </div>
+
+    <div class="question-seven-container questions-group-poisitioning">
+      <p id="question-seven-text" class="question-text">
+        Which country has 3 capital cities?</p>
+      <button class="question-btns correct-btn" onclick="questionSevenCorrect()">
+        South Africa
+      </button>
+      <button class="question-btns" onclick="questionSevenIncorrect()">
+        Swizterland
+      </button>
+      <button class="question-btns" onclick="questionSevenIncorrect()">
+        China
+      </button>
+      <button class="question-btns" onclick="questionSevenIncorrect()">
+        Brazil
+      </button>
+    </div>
+
+    <div class="question-eight-container questions-group-poisitioning">
+      <p id="question-eight-text" class="question-text">
+        What national flag is the only non rectangular flag</p>
+      <button class="question-btns" onclick="questionEightIncorrect()">
+        South Sudan
+      </button>
+      <button class="question-btns correct-btn" onclick="questionEightCorrect()">
+        Nepal
+      </button>
+      <button class="question-btns" onclick="questionEightIncorrect()">
+        Kuwait
+      </button>
+      <button class="question-btns" onclick="questionEightIncorrect()">
+        Papua New Guinea
+      </button>
+    </div>
+
+    <div class="question-nine-container questions-group-poisitioning">
+      <p id="question-nine-text" class="question-text">
+        Which country has 20% of its land reclammied from water?</p>
+      <button class="question-btns" onclick="questionNineIncorrect()">
+        Tuvalu
+      </button>
+      <button class="question-btns" onclick="questionNineIncorrect()">
+        Fiji
+      </button>
+      <button class="question-btns" onclick="questionNineIncorrect()">
+        Jamacia
+      </button>
+      <button class="question-btns correct-btn" onclick="questionNineCorrect()">
+        Netherlands
+      </button>
+    </div>
+
+    <div class="question-ten-container questions-group-poisitioning">
+      <p id="question-ten-text" class="question-text">
+        What is the most forested country by percentage of land coverage?</p>
+      <button class="question-btns" onclick="questionTenIncorrect()">
+        Finland
+      </button>
+      <button class="question-btns correct-btn" onclick="questionTenCorrect()">
+        Suriname
+      </button>
+      <button class="question-btns" onclick="questionTenIncorrect()">
+        Bhutan 
+      </button>
+      <button class="question-btns" onclick="questionTenIncorrect()">
+        Canada
+      </button>
+      <button class="question-btns" onclick="questionTenIncorrect()">
+        Sweden
+      </button>
+    </div>
+
+    <div class="question-eleven-container questions-group-poisitioning">
+      <p id="question-eleven-text" class="question-text">
+        Who owns Antarctica?</p>
+      <button class="question-btns" onclick="questionElevenIncorrect()">
+        United Nations
+      </button>
+      <button class="question-btns" onclick="questionElevenIncorrect()">
+        N.A.T.O
+      </button>
+      <button class="question-btns" onclick="questionElevenIncorrect()">
+        United Nations permadent members
+      </button>
+      <button class="question-btns correct-btn" onclick="questionElevenCorrect()">
+        A treaty system
+      </button>
+      <button class="question-btns" onclick="questionElevenIncorrect()">
+        The Penguins of Madagascar
+      </button>
+    </div>
+
+    <div class="question-twelve-container questions-group-poisitioning">
+      <p id="question-twelve-text" class="question-text">
+        Which country has the most islands?</p>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Japan
+      </button>
+      <button class="question-btns correct-btn" onclick="questionTwelveCorrect()">
+        Sweden
+      </button>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Indonesia
+      </button>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Finland
+      </button>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Canada
+      </button>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Greece
+      </button>
+      <button class="question-btns" onclick="questionTwelveIncorrect()">
+        Norway
+      </button>
+    </div>
+
+    <div class="question-thirteen-container questions-group-poisitioning">
+      <p id="question-thirteen-text" class="question-text">
+        What is *probably* the oldest country</p>
+      <button class="question-btns" onclick="questionThirteenIncorrect()">
+        United Kingdom
+      </button>
+      <button class="question-btns" onclick="questionThirteenIncorrect()">
+        Morroco
+      </button>
+      <button class="question-btns" onclick="questionThirteenIncorrect()">
+        Yemen
+      </button>
+      <button class="question-btns correct-btn" onclick="questionThirteenCorrect()">
+        San Marino
+      </button>
+    </div>
+
+    <div class="question-fourteen-container questions-group-poisitioning">
+      <p id="question-fourteen-text" class="question-text">
+        Which country uses paparika (the spice) in decoration</p>
+      <button class="question-btns" onclick="questionFourteenIncorrect()">
+        Vietnam
+      </button>
+      <button class="question-btns" onclick="questionFourteenIncorrect()">
+        Eygpt
+      </button>
+      <button class="question-btns correct-btn" onclick="questionFourteenCorrect()">
+        Hungary
+      </button>
+      <button class="question-btns" onclick="questionFourteenIncorrect()">
+        Mexico
+      </button>
+    </div>
+
+    <div class="question-fifteen-container questions-group-poisitioning">
+      <p id="question-fifteen-text" class="question-text">
+        What was the most visited country of 2025</p>
+      <button class="question-btns" onclick="">
+        Spain
+      </button>
+      <button class="question-btns" onclick="questionFifteenIncorrect()">
+        United States
+      </button>
+      <button class="question-btns" onclick="questionFifteenIncorrect()">
+        Thailand
+      </button>
+      <button class="question-btns" onclick="questionFifteenIncorrect()">
+        Italy
+      </button>
+      <button class="question-btns" onclick="questionFifteenIncorrect()">
+        Turkey
+      </button>
+      <button class="question-btns correct-btn" onclick="questionFifteenCorrect()">
+        France
+      </button>
+      <button class="question-btns" onclick="questionFifteenIncorrect()">
+        Japan
+      </button>
+    </div>
+  </div>
+  <!-- #endregion -->
+
+  <!-- #region Result Content -->
+  <div class="results-container">
+    <div class="correct-incorrect-container">
+      <p id="correct">✅</p>
+      <p id="incorrect">❌</p>
+    </div>
+    <p id="correct-result-display-one" class="results">
+      Unfortunely you would burn to a crisp before reaching Hobbington though.
+    </p>
+    <p id="incorrect-result-display-one" class="results">
+      You would end up in New Zealand. You could always prove me wrong though. 😉
+    </p>
+    
+    <p id="correct-result-display-two" class="results">
+      But did you know Jamacia is the only country without red, white, or blue on their flag.
+    </p>
+    <p id="incorrect-result-display-two" class="results">
+      Red, white, and blue are the most common colors on countries flags. Jamacia's flag is the only countries without any of these colours.
+    </p>
+    
+    <p id="correct-result-display-three" class="results">
+      Fins drink 6 cups a day in fact.
+    </p>
+    <p id="incorrect-result-display-three" class="results">
+      Fins consume the most coffee per person in the world.
+    </p>
+
+    <p id="correct-result-display-four" class="results">
+      Most Northen, but nowhere near the most cold!
+    </p>
+    <p id="incorrect-result-display-four" class="results">
+      Reykjavik (Iceland) is the most northen capital. Its a cool fact to tell someone who won't care.
+    </p>
+
+    <p id="correct-result-display-five" class="results">
+      Also Windiest, reaching 240km/h peak!
+    </p>
+    <p id="incorrect-result-display-five" class="results">
+      Wellington (New Zealand) is the southernmost capital city. Sorry Australians, you lose again.
+    </p>
+
+    <p id="correct-result-display-six" class="results">
+    </p>
+    <p id="incorrect-result-display-six" class="results">
+    </p>
+
+    <p id="correct-result-display-seven" class="results">
+    </p>
+    <p id="incorrect-result-display-seven" class="results">
+    </p>
+
+    <p id="correct-result-display-eight" class="results">
+    </p>
+    <p id="incorrect-result-display-eight" class="results">
+    </p>
+
+    <p id="correct-result-display-nine" class="results">
+    </p>
+    <p id="incorrect-result-display-nine" class="results">
+    </p>
+
+    <p id="correct-result-display-ten" class="results">
+    </p>
+    <p id="incorrect-result-display-ten" class="results">
+    </p>
+
+    <p id="correct-result-display-eleven" class="results">
+    </p>
+    <p id="incorrect-result-display-eleven" class="results">
+    </p>
+
+    <p id="correct-result-display-twelve" class="results">
+    </p>
+    <p id="incorrect-result-display-twelve" class="results">
+    </p>
+
+    <p id="correct-result-display-thirteen" class="results">
+    </p>
+    <p id="incorrect-result-display-thirteen" class="results">
+    </p>
+
+    <p id="correct-result-display-fourteen" class="results">
+    </p>
+    <p id="incorrect-result-display-fourteen" class="results">
+    </p>
+
+    <p id="correct-result-display-fifteen" class="results">
+    </p>
+    <p id="incorrect-result-display-fifteen" class="results">
+    </p>
+
+
+    <div class="next-question-btn-container">
+      <button id="show-question-two-btn" class="show-next-question-btn" onclick="showQuestionTwo()">Next Question</button>
+      <button id="show-question-three-btn" class="show-next-question-btn" onclick="showQuestionThree()">Next Question</button>
+      <button id="show-question-four-btn" class="show-next-question-btn" onclick="showQuestionFour()">Next Question</button>
+      <button id="show-question-five-btn" class="show-next-question-btn" onclick="showQuestionFive()">Next Question</button>
+      <button id="show-question-six-btn" class="show-next-question-btn" onclick="showQuestionSix()">Next Question</button>
+      <button id="show-question-seven-btn" class="show-next-question-btn" onclick="showQuestionSeven()">Next Question</button>
+      <button id="show-question-eight-btn" class="show-next-question-btn" onclick="showQuestionEight()">Next Question</button>
+      <button id="show-question-nine-btn" class="show-next-question-btn" onclick="showQuestionNine()">Next Question</button>
+      <button id="show-question-ten-btn" class="show-next-question-btn" onclick="showQuestionTen()">Next Question</button>
+      <button id="show-question-eleven-btn" class="show-next-question-btn" onclick="showQuestionEleven()">Next Question</button>
+      <button id="show-question-twelve-btn" class="show-next-question-btn" onclick="showQuestionTwelve()">Next Question</button>
+      <button id="show-question-thirteen-btn" class="show-next-question-btn" onclick="showQuestionThirteen()">Next Question</button>
+      <button id="show-question-fourteen-btn" class="show-next-question-btn" onclick="showQuestionFourteen()">Next Question</button>
+      <button id="show-question-fifteen-btn" class="show-next-question-btn" onclick="showQuestionFifteen()">Next Question</button>
+      <button id="show-end-screen-btn" class="show-next-question-btn" onclick="showEndScreen()">Results</button>
+    </div>
+  </div>
+  <!--Change Correct and Incorrect to be stanadlone, and make them bigger-->
+  <!-- #endregion -->
+
+  <div class="end-screen-container">
+    <p id="score-display"></p>
+    <p id="score-text">Example text here</p>
+  </div>
+
+  <p id="question-counter"></p>
+  
+  <script src="index.js"></script>
+  <script src="../nav.js"></script>
+</body>
+</html>
