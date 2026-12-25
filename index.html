@@ -3,20 +3,42 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portfolio</title>
+  <title>Drum Kit</title>
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="nav.css">
+  <link rel="stylesheet" href="../nav.css">
 </head>
 <body>
-  <site-nav></site-nav>
-
-
-  <div class="title-container">
-    <h1 id="main-title">Simia Portfolio</h1>
-    <p id="title-subtext">Some subtext would go here...</p>
+  <site-nav base="../"></site-nav>
+  
+  <div class="drumkit-container">
+    <img src="img/01_high_hat.png" id="high-hat" class="drumkit" onclick="playSound('highHat')">
+    <img src="img/02_snare_drum.png" id="snare" class="drumkit" onclick="playSound('snare')">
+    <img src="img/03_crash_symbol.png" id="crash" class="drumkit" onclick="playSound('crash')">
+    <img src="img/04_bass_drum.png" id="bass" class="drumkit" onclick="playSound('bass')">
+    <img src="img/05_high_tom.png" id="high-tom" class="drumkit" onclick="playSound('highTom')">
+    <img src="img/06_mid_tom.png" id="mid-tom" class="drumkit" onclick="playSound('midTom')">
+    <img src="img/07_ride_symbol.png" id="ride" class="drumkit" onclick="playSound('ride')">
+    <img src="img/08_floor_tom.png" id="floor-tom" class="drumkit" onclick="playSound('floorTom')">
   </div>
 
+  <div class="keybind-container">
+    <p id="keybind">
+      Q: High-Hat<br>
+      J: Snare<br>
+      W: Crash<br>
+      E: Bass<br>
+      I: High-Tom<br>
+      K: Mid-Tom<br>
+      O: Ride<br>
+      L: Floor-Tom
+    </p>
+  </div>
+
+  <div class="btn-container">
+    <button onclick="showKeybinds()" id="show-keybinds-btn" class="keybinds-btn">Show Keybinds</button>
+    <button onclick="hideKeybinds()" id="hide-keybinds-btn" class="keybinds-btn">Hide Keybinds</button>
+  </div>
   <script src="index.js"></script>
-  <script src="nav.js"></script>
+  <script src="../nav.js"></script>
 </body>
 </html>
